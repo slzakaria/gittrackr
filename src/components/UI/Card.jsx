@@ -32,13 +32,14 @@ const Card = ({
 				</div>
 			</div>
 			<div className='max-w-fit flex flex-col justify-around'>
-				<div className='cursor-pointer'>
+				<a
+					href={html_url ? `${html_url.replace(/\/$/, "")}/issues` : undefined}
+					target='_blank'
+					rel='noopener noreferrer'>
 					<Badge color='bg-details'>
-						<a href={html_url} target='_blank'>
-							<span className='text-primary'> {open_issues_count} Issues</span>
-						</a>{" "}
+						<span className='text-primary'> {open_issues_count} Issues</span>
 					</Badge>
-				</div>
+				</a>
 				<div>
 					<p className='text-details underline'>{pushed_at}</p>
 				</div>
